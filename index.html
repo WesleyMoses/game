@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cheap Flights</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>SKY $AVER</h1>
+        <img src="images/pexels-reto-b%C3%BCrkler.jpg" alt="Plane Image">
+    </div>
+    <div class="navbar">
+        <div class="button-box">
+            <a href="home" class="button">Home</a>
+        </div>
+        <div class="button-box">
+            <a href="about" class="button">About</a>
+        </div>
+        <div class="button-box">
+            <a href="contact" class="button">Contact</a>
+        </div>
+        <div class="button-box">
+            <a href="sign up" class="button">Sign up</a>
+        </div>
+    </div>
+    <div class="centered-container">
+        <h2>Are you a Student who wants to travel around exploring your country but flights are very expensive? Well, look no further!!<br>Here at Sky $aver, we offer flights on a budget for students like you.</h2>
+        <div class="login-options">
+            <button onclick="openLogin('staff')">Login as Staff</button>
+            <button onclick="openLogin('admin')">Login as Administrator</button>
+            <button onclick="openLogin('student')">Login as Student</button>
+            <div class="login-functions">
+        <button onclick="loginWithFacebook()">Login with Facebook</button>
+        <button onclick="loginWithEmail()">Login with Email</button>
+        <button onclick="loginWithGmail()">Login with Gmail</button>
+    </div>
+        </div>
+        <div id="login-container" class="hidden">
+            <div class="login-box">
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <a href="#" onclick="showForgotPassword()">Forgot Password?</a>
+            <button onclick="login()">Login</button>
+        </div>
+    </div>
+    <div class="additional-picture">
+        <img src="images/picture.webp" alt="Plane image 2">
+    </div>
+    </div>
+    <script src="script.js"></script>
+    <footer></footer>
+</body>
+</html>
+
+
+
+
+
+
